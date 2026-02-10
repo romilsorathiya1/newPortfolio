@@ -41,7 +41,7 @@ export const metadata = {
     description: "Full Stack Developer specializing in MERN Stack and Next.js. Building modern web applications.",
   },
   verification: {
-    google: "", // Add Google Search Console verification code here later
+    google: "edBnrkm8NjPrFj1iHDfjsND_SxzwtLhQX71bMV50WWo",
   },
   alternates: {
     canonical: "/",

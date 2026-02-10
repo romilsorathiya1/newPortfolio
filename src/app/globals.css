@@ -1902,6 +1902,8 @@ img {
   font-size: 1.05rem;
   color: var(--text-primary);
   font-weight: 600;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .contact-item-text a:hover {
@@ -2016,6 +2018,35 @@ img {
   z-index: 1000;
   animation: slideIn 0.3s cubic-bezier(0.16, 1, 0.3, 1);
   min-width: 300px;
+  overflow: hidden;
+}
+
+.notification-toast::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  animation: progress 5s linear forwards;
+}
+
+.notification-toast.success::after {
+  background: var(--success);
+}
+
+.notification-toast.error::after {
+  background: #ef4444;
+}
+
+@keyframes progress {
+  from {
+    width: 100%;
+  }
+
+  to {
+    width: 0%;
+  }
 }
 
 .notification-toast.success {
@@ -2597,6 +2628,11 @@ img {
 
   .btn-submit {
     padding: 14px 20px;
+  }
+
+  .contact-item-text span,
+  .contact-item-text a {
+    font-size: 0.9rem;
   }
 }
 
