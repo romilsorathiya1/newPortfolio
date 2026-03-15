@@ -94,17 +94,17 @@ export default function Portfolio() {
   const experience = [
     {
       role: 'Software Developer Intern',
-      company: 'Spinnovate Ltd',
-      period: 'Dec 2025 - Present',
-      description: 'Developing two e-commerce platforms for perfume and cleaning products. Building robust, scalable web applications using Next.js and MongoDB.',
-      skills: ['Next.js', 'MongoDB']
+      company: 'Spinnovate Ltd (Remote)',
+      period: 'Dec 2025 – Mar 2026',
+      description: '• Developed two eCommerce platforms including a custom perfume products and an eco-friendly cleaning products store.\n• Built scalable backend features using Next.js API Routes for product management, cart handling, and order processing.\n• Implemented Redis caching and Cloudflare caching to improve performance and reduce server load.\n• Optimized the system to handle ~150 concurrent users placing orders simultaneously without performance issues.',
+      skills: ['Next.js', 'Next.js API Routes', 'JavaScript', 'CSS', 'Redis', 'Cloudflare', 'Brevo', 'PostgreSQL', 'MongoDB']
     },
     {
-      role: 'Full Stack Developer Intern',
-      company: 'Gujarat Samachar (GS TV)',
-      period: 'Mid 2025',
-      description: 'Contributed to the College ERP system development. Designed and implemented the Attendance Module to streamline student tracking and management.',
-      skills: ['Next.js', 'MongoDB']
+      role: 'Software Development Intern',
+      company: 'Shreyarth Aaspas Ltd. (GSTV News Channel)',
+      period: 'Nov 2025 – Apr 2026',
+      description: '• Developed and implemented an Attendance Management Module as part of the university’s internal ERP system.\n• Designed features to record, manage, and track student attendance digitally, improving accuracy and reducing manual work.\n• Collaborated with team members to improve digital content management and technical operations.',
+      skills: ['Next.js', 'Next API Routes', 'JavaScript', 'CSS', 'MongoDB']
     }
   ];
 
@@ -225,7 +225,8 @@ export default function Portfolio() {
         '/certificates/c7.jpg',
         '/certificates/c8.jpeg',
         '/certificates/c9.jpeg',
-        '/certificates/c10.jpg'
+        '/certificates/c10.jpg',
+        '/certificates/c11.jpg'
       ],
       variant: 'collection',
       issuer: 'Various Platforms',
@@ -233,11 +234,20 @@ export default function Portfolio() {
       type: 'Collection'
     },
     {
+      title: 'GLS Cyber Shadez 2026 Hackathon',
+      issuer: 'GLS University',
+      date: '2026',
+      description: 'Participated in GLS Cyber Shadez 2026 Hackathon',
+      icon: <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" /></svg>,
+      type: 'Participation',
+      variant: 'compact'
+    },
+    {
       title: 'Higher Secondary (12th)',
       issuer: 'GSEB Board',
       date: '2023',
       description: 'Passed 12th grade with 97.01 PR',
-      icon: <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z" /><path d="M6 12v5c3 0 6-1 6-1v-4" /></svg>,
+      icon: <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" /><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" /></svg>,
       type: 'Education',
       variant: 'compact'
     },
@@ -246,7 +256,7 @@ export default function Portfolio() {
       issuer: 'Shreyarth University, Ahmedabad',
       date: 'Present',
       description: 'Pursuing Integrated M.Sc. IT. Currently in 3rd Year. 4th Sem SGPA: 9.36',
-      icon: <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" /><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" /></svg>,
+      icon: <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z" /><path d="M6 12v5c3 0 6-1 6-1v-4" /></svg>,
       type: 'Degree',
       variant: 'compact'
     }
@@ -480,7 +490,7 @@ export default function Portfolio() {
                 <div className="experience-content">
                   <h3>{exp.role}</h3>
                   <h4>{exp.company}</h4>
-                  <p>{exp.description}</p>
+                  <p style={{ whiteSpace: 'pre-line' }}>{exp.description}</p>
                   <div className="experience-tags">
                     {exp.skills.map((skill, j) => (
                       <span key={j}>{skill}</span>
@@ -618,10 +628,28 @@ export default function Portfolio() {
                     <div style={{ flex: 1 }}>
                       <h3 className="achievement-title">{item.title}</h3>
                       <p className="achievement-issuer">{item.issuer}</p>
-                      <p className="achievement-description">{item.description}</p>
+                      {item.description && <p className="achievement-description">{item.description}</p>}
                       <p className="achievement-date">{item.date}</p>
                       <span className="achievement-badge">✓ {item.type}</span>
                     </div>
+                    {item.image && (
+                      <div
+                        className="gallery-thumbnail"
+                        onClick={() => setSelectedImage(item.image)}
+                        style={{ width: '80px', height: '60px', flexShrink: 0, marginLeft: '15px' }}
+                      >
+                        <Image
+                          src={item.image}
+                          alt={item.title}
+                          fill
+                          style={{ objectFit: 'cover' }}
+                          className="thumbnail-img"
+                        />
+                        <div className="thumbnail-overlay">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M15 3h6v6" /><path d="M10 14 21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg>
+                        </div>
+                      </div>
+                    )}
                   </>
                 ) : (
                   <>
