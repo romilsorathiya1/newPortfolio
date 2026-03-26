@@ -351,7 +351,7 @@ export default function Portfolio() {
               Specializing in building modern, scalable web applications that make an impact.
             </p>
             <div className="hero-buttons">
-              <a href="/resume.pdf" download="Romil_Sorathiya_Resume.pdf" target="_blank" className="btn btn-primary">
+              <a href="/Resume.pdf" download="Romil_Sorathiya_Resume.pdf" target="_blank" className="btn btn-primary">
                 Download Resume
                 <span className="btn-icon">
                   <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">

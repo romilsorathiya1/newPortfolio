@@ -5,7 +5,6 @@ import Link from 'next/link';
 
 export default function EssenceCleanProject() {
     const [theme, setTheme] = useState('dark');
-    const [showPopup, setShowPopup] = useState(false);
     const [scrolled, setScrolled] = useState(false);
 
     useEffect(() => {
@@ -28,14 +27,9 @@ export default function EssenceCleanProject() {
         localStorage.setItem('theme', newTheme);
     };
 
-    const handleLiveDemoClick = (e) => {
-        e.preventDefault();
-        setShowPopup(true);
-    };
+    
 
-    const closePopup = () => {
-        setShowPopup(false);
-    };
+   
 
     return (
         <>
@@ -150,14 +144,16 @@ export default function EssenceCleanProject() {
                                     <div style={{ display: 'flex', flexDirection: 'column', gap: '15px' }}>
 
 
-                                        <button
-                                            onClick={handleLiveDemoClick}
+                                       <a
+                                            href="https://essence-clean.com/"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
                                             className="btn btn-primary"
                                             style={{ width: '100%', justifyContent: 'center' }}
                                         >
                                             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3m-2 16H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2v7z" /></svg>
                                             View Live Demo
-                                        </button>
+                                        </a>
                                     </div>
                                 </div>
                             </div>
@@ -182,70 +178,6 @@ export default function EssenceCleanProject() {
                     </div>
                 </div>
             </main>
-
-            {/* Development Popup */}
-            {showPopup && (
-                <div style={{
-                    position: 'fixed',
-                    inset: 0,
-                    background: 'rgba(0,0,0,0.6)',
-                    backdropFilter: 'blur(5px)',
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                    zIndex: 9999
-                }} onClick={closePopup}>
-                    <div style={{
-                        background: 'var(--bg-card)',
-                        border: '1px solid var(--border)',
-                        padding: '30px',
-                        borderRadius: '20px',
-                        maxWidth: '400px',
-                        width: '90%',
-                        position: 'relative',
-                        boxShadow: 'var(--shadow-xl)',
-                        textAlign: 'center',
-                        animation: 'fadeInUp 0.3s ease-out'
-                    }} onClick={e => e.stopPropagation()}>
-                        <div style={{
-                            width: '60px',
-                            height: '60px',
-                            background: 'rgba(245, 158, 11, 0.1)',
-                            borderRadius: '50%',
-                            display: 'flex',
-                            alignItems: 'center',
-                            justifyContent: 'center',
-                            margin: '0 auto 20px auto',
-                            color: 'var(--warning)'
-                        }}>
-                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" /><line x1="12" y1="9" x2="12" y2="13" /><line x1="12" y1="17" x2="12.01" y2="17" /></svg>
-                        </div>
-
-                        <h3 style={{
-                            fontSize: '1.5rem',
-                            fontWeight: '700',
-                            marginBottom: '10px',
-                            fontFamily: 'var(--font-display)'
-                        }}>In Development</h3>
-
-                        <p style={{
-                            color: 'var(--text-secondary)',
-                            marginBottom: '24px',
-                            lineHeight: '1.6'
-                        }}>
-                            This project is currently in the <strong>development phase</strong>. The live deployment will be available soon!
-                        </p>
-
-                        <button
-                            onClick={closePopup}
-                            className="btn btn-primary"
-                            style={{ width: '100%' }}
-                        >
-                            Got it
-                        </button>
-                    </div>
-                </div>
-            )}
         </>
     );
 }
