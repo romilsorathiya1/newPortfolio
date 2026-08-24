@@ -154,61 +154,69 @@ export default function Portfolio() {
       internalLink: '/projects/tools-io'
     },
     {
+      title: 'US Agrishield',
+      description: 'Branding website for an agrochemicals business (freelance). Product pages and support.',
+      image: '/images/p4.png',
+      tech: ['Next.js', 'CSS'],
+      internalLink: '/projects/us-agrishield'
+    },
+    {
       title: 'Gemini Clone',
       description: 'Clone of Google Gemini AI with exact UI/UX, built using React, Tailwind CSS and integrated with real Gemini API for responses.',
-      image: '/images/p4.png',
+      image: '/images/p5.png',
       tech: ['React', 'Gemini API', 'Tailwind CSS'],
       internalLink: '/projects/gemini-clone'
     },
     {
       title: 'SU Attendance',
       description: 'College ERP attendance module for streamlined student tracking and management.',
-      image: '/images/p5.png',
+      image: '/images/p6.png',
       tech: ['Next.js', 'MongoDB'],
       internalLink: '/projects/attendance-system'
     },
     {
       title: 'Ingenious Techworks',
       description: 'Company website for a new tech startup with modern design and AI-powered chatbot.',
-      image: '/images/p6.png',
+      image: '/images/p7.png',
       tech: ['Next.js', 'MongoDB', 'Llama 3.3'],
       internalLink: '/projects/ingenious-techworks'
     },
     {
       title: 'University Website',
       description: 'Complete college website with information portal, student resources, and administration features. College project.',
-      image: '/images/p7.png',
+      image: '/images/p8.png',
       tech: ['PHP', 'HTML', 'CSS', 'MySQL'],
       internalLink: '/projects/university-website'
     },
     {
       title: 'Job Portal',
       description: 'Job listing and application platform with search, filtering, and applicant tracking. College project.',
-      image: '/images/p8.png',
+      image: '/images/p9.png',
       tech: ['Django', 'SQLite3'],
       internalLink: '/projects/job-portal'
     },
     {
       title: 'Basti-ki-pathshala Foundation',
       description: 'NGO website promoting educational initiatives and community development programs.',
-      image: '/images/p9.png',
+      image: '/images/p10.png',
       tech: ['HTML', 'CSS', 'JavaScript'],
       internalLink: '/projects/basti-ki-pathshala'
     },
     {
       title: 'Tic-Tac-Toe Game',
       description: 'Interactive two-player game with score tracking and responsive design. 2nd semester project.',
-      image: '/images/p10.png',
+      image: '/images/p11.png',
       tech: ['HTML', 'CSS', 'JavaScript'],
       internalLink: '/projects/tic-tac-toe'
     },
     {
       title: 'QR Code Generator',
       description: 'React-based application for generating customizable QR codes instantly.',
-      image: '/images/p11.png',
+      image: '/images/p12.png',
       tech: ['React', 'CSS'],
       internalLink: '/projects/qr-code-generator'
     }
+    
   ];
 
   const achievements = [

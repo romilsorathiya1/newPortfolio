@@ -22,6 +22,7 @@ export default function sitemap() {
         'basti-ki-pathshala',
         'tic-tac-toe',
         'qr-code-generator',
+        'us-agrishield',
     ].map((project) => ({
         url: `${baseUrl}/projects/${project}`,
         lastModified: new Date().toISOString(),
